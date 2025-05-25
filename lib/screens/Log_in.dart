@@ -142,15 +142,13 @@ class _LogInState extends State<LogIn> {
                       width: double.infinity,
 
                       child: ElevatedButton(
-                        onPressed: () async {
-                          if (_formKey.currentState!.validate()) {
-                            try{
-                              await login();
-                            }catch(e){
-                              ScaffoldMessenger.of(context).showSnackBar(
-                              SnackBar(content: Text(e.toString())));
-                            }
-                          }
+                        onPressed: () {
+                          Navigator.pushReplacement(context,
+                          MaterialPageRoute(builder: (context) => ProfileScreen(
+                          username: 'username',
+                          email: 'email',
+                          ))
+                        );
                         },
                         style: ElevatedButton.styleFrom(
                           backgroundColor: Color.fromARGB(255, 63, 150, 222),

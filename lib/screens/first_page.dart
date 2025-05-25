@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:projet_signe/theme/app_theme.dart';
+// ignore: unused_import
+import 'package:projet_signe/component/Background_Painter.dart';
+
 
 class FirstPage extends StatefulWidget {
   const FirstPage({super.key});
@@ -66,11 +69,11 @@ class _FirstPageState extends State<FirstPage> {
                   child: Image.asset('images/photo1.jpg', fit: BoxFit.cover),
                 ),
               ),
-             const SizedBox(height: 35),
+             const SizedBox(height: 15),
               // زر Sign Up
               SizedBox(
-                width: 200,
-                height: 50,
+                width: 175,
+                height: 40,
                 child: ElevatedButton(
                   onPressed: () {
                     Navigator.pushNamed(context, '/signup');
@@ -88,11 +91,11 @@ class _FirstPageState extends State<FirstPage> {
                   ),
                 ),
               ),
-              const SizedBox(height: 20),
+              const SizedBox(height: 15),
               // زر Login
               SizedBox(
-                width: 200,
-                height: 50,
+                width: 175,
+                height: 40,
                 child: ElevatedButton(
                   onPressed: () {
                     Navigator.pushNamed(context, '/login');
@@ -114,10 +117,71 @@ class _FirstPageState extends State<FirstPage> {
                   ),
                 ),
               ),
+             /* // ✅ Connexion Admin (corrigé)
+              const SizedBox(height: 15),
+              // ✅ Connexion Admin avec mot de passe via boîte de dialogue
+              TextButton(
+                onPressed: () {
+                  final TextEditingController passwordController =
+                      TextEditingController();
+                  showDialog(
+                    context: context,
+                    builder: (context) {
+                      return AlertDialog(
+                        title: const Text('Authentification Admin'),
+                        content: TextField(
+                          controller: passwordController,
+                          obscureText: true,
+                          decoration: const InputDecoration(
+                            labelText: 'Mot de passe',
+                            border: OutlineInputBorder(),
+                          ),
+                        ),
+                        actions: [
+                          TextButton(
+                            onPressed: () {
+                              Navigator.of(context).pop();
+                            },
+                            child: const Text('Annuler'),
+                          ),
+                          ElevatedButton(
+                            onPressed: () {
+                              const String adminPassword =
+                                  'admin123'; // 🔐 Mot de passe admin
+                              if (passwordController.text == adminPassword) {
+                                Navigator.of(
+                                  context,
+                                ).pop(); // Fermer la boîte de dialogue
+                                Navigator.push(
+                                  context,
+                                  MaterialPageRoute(
+                                    builder: (context) => AdminDashboard(),
+                                  ),
+                                );
+                              } else {
+                                ScaffoldMessenger.of(context).showSnackBar(
+                                  const SnackBar(
+                                    content: Text('Mot de passe incorrect'),
+                                  ),
+                                );
+                              }
+                            },
+                            child: const Text('Se connecter'),
+                          ),
+                        ],
+                      );
+                    },
+                  );
+                },
+                child: const Text(
+                  'Connexion Admin',
+                  style: TextStyle(color: Colors.blue),
+                ),
+              ),*/
             ],
           ),
-        ),
+          ),
       ),
     );
   }
-}
+  }
