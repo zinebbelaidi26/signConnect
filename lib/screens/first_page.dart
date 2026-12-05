@@ -3,7 +3,6 @@ import 'package:projet_signe/theme/app_theme.dart';
 // ignore: unused_import
 import 'package:projet_signe/component/Background_Painter.dart';
 
-
 class FirstPage extends StatefulWidget {
   const FirstPage({super.key});
 
@@ -69,7 +68,7 @@ class _FirstPageState extends State<FirstPage> {
                   child: Image.asset('images/photo1.jpg', fit: BoxFit.cover),
                 ),
               ),
-             const SizedBox(height: 15),
+              const SizedBox(height: 15),
               // زر Sign Up
               SizedBox(
                 width: 175,
@@ -91,7 +90,7 @@ class _FirstPageState extends State<FirstPage> {
                   ),
                 ),
               ),
-              const SizedBox(height: 15),
+
               // زر Login
               SizedBox(
                 width: 175,
@@ -117,7 +116,7 @@ class _FirstPageState extends State<FirstPage> {
                   ),
                 ),
               ),
-             /* // ✅ Connexion Admin (corrigé)
+              /* // ✅ Connexion Admin (corrigé)
               const SizedBox(height: 15),
               // ✅ Connexion Admin avec mot de passe via boîte de dialogue
               TextButton(
@@ -180,8 +179,8 @@ class _FirstPageState extends State<FirstPage> {
               ),*/
             ],
           ),
-          ),
+        ),
       ),
     );
   }
-  }
+}

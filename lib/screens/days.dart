@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 class SignLanguageDays extends StatelessWidget {
   final List<String> daysList = [
-   /* 'Monday': 'images/monday1.jpg',
+    /* 'Monday': 'images/monday1.jpg',
     'Tuesday': 'images/tusday.PNG',
     'Wednesday': 'images/wedensday.PNG',
     'Thursday': 'images/thursday.PNG',
@@ -10,14 +10,20 @@ class SignLanguageDays extends StatelessWidget {
     'Saturday': 'images/saturday.jpg',
     'Sunday': 'images/sunday1.png',
     'Weekend': 'images/sunday1.png',*/
-    'Saturday','Sunday','Monday','Thursday', 'Wednesday', 'Tuesday','Friday',
-    'Weekend'
+    'Saturday',
+    'Sunday',
+    'Monday',
+    'Thursday',
+    'Wednesday',
+    'Tuesday',
+    'Friday',
+    'Weekend',
   ];
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("Jours de la semaine")),
+      appBar: AppBar(title: Text("Weed day")),
       body: Padding(
         padding: const EdgeInsets.all(8.0),
         child: GridView.builder(
@@ -67,4 +73,3 @@ class SignLanguageDays extends StatelessWidget {
     );
   }
 }
-
